@@ -8,7 +8,7 @@ services:
       context: ./docker
       dockerfile: Dockerfile
       args:
-        RUNNER_VERSION: ${RUNNER_VERSION:-2.337.0}
+        RUNNER_VERSION: ${RUNNER_VERSION:-2.339.1}
         # Leave empty to auto-detect from the build platform (see docker/Dockerfile).
         RUNNER_ARCH: ${RUNNER_ARCH:-}
         INSTALL_DOCKER_CLI: ${INSTALL_DOCKER_CLI:-true}

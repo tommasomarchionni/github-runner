@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- `actions/runner` 2.339.1 (GitHub refuses 2.337.0 from 25 December 2026) and the Playwright
+  browser 1.66.1. A volume mounted at `/home/runner/actions-runner` keeps the runner it already
+  holds: recreate the volume, or allow the self-update, to move an existing runner.
+
 ### Added
 
 - A job-started hook (`/home/runner/job-started.sh`, set through `ACTIONS_RUNNER_HOOK_JOB_STARTED`)

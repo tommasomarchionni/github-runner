@@ -7,7 +7,7 @@
 
 ```bash
 docker build -t github-runner:local \
-  --build-arg RUNNER_VERSION=2.337.0 \
+  --build-arg RUNNER_VERSION=2.339.1 \
   -f docker/Dockerfile docker
 
 docker run -d \

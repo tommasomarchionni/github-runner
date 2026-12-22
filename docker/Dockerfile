@@ -5,7 +5,7 @@
 #
 # Build:
 #   docker build -t github-runner:local \
-#     --build-arg RUNNER_VERSION=2.337.0 \
+#     --build-arg RUNNER_VERSION=2.339.1 \
 #     -f docker/Dockerfile .
 #
 # The Playwright version the bundled browser is installed for. A project whose
@@ -13,7 +13,7 @@
 # docs/bundled-tools.md, "Playwright browser"): keep it equal to the version of
 # the projects that use this image. Declared before the first FROM so that both
 # stages below see the same default.
-ARG PLAYWRIGHT_VERSION=1.65.2
+ARG PLAYWRIGHT_VERSION=1.66.1
 
 # --- Build stage: the Playwright command line, only to install the browser --
 # Node.js and playwright-core never reach the final image: the browser step
@@ -37,7 +37,7 @@ RUN mkdir -p /opt/playwright-cli/bin && \
 # LTS by hand once GitHub-hosted runners offer it.
 FROM ubuntu:24.04
 
-ARG RUNNER_VERSION=2.337.0
+ARG RUNNER_VERSION=2.339.1
 # Leave empty to auto-detect from the build platform (recommended, and
 # required for multi-arch `docker buildx build --platform ...` builds).
 # Set explicitly ("x64" or "arm64") only to force a specific tarball.
